@@ -17,6 +17,8 @@ public class StateMachine : MonoBehaviour
     protected int _currentState;
     public int CurrentStateIndex { get { return this._currentState; } }
 
+    protected string _characterName = "";
+
     private void OnEnable()
     {
         DialogController.OnEndDialog += OnEndDialog_Callback;
@@ -27,9 +29,10 @@ public class StateMachine : MonoBehaviour
         DialogController.OnEndDialog -= OnEndDialog_Callback;
     }
 
-    protected virtual void Start()
+    public virtual void InitStateMachine(CharacterData characterData)
     {
-        this._currentState = 0;
+        this._characterName = characterData.characterName;
+        this._currentState = GameManager.Instance.SaveSystem.FetchCharacterState(this._characterName);
         if (this._states == null) return;
         this._states[this._currentState].OnEnter();
     }
@@ -45,7 +48,8 @@ public class StateMachine : MonoBehaviour
             this._states[this._currentState].OnExit();
             this._currentState = nextState;
             this._states[this._currentState].OnEnter();
-            Debug.Log(this._currentState);
+            if (this._characterName == "") return;
+            GameManager.Instance.SaveSystem.SaveCharacterState(this._characterName, this._currentState);
         }
     }
 

@@ -51,12 +51,14 @@ public class GameManager : PersistentSingleton<GameManager>
 
     private void OnApplicationPause(bool pause)
     {
+        // TODO: mover pra botao de sabve
         if (this._saveSystem == null) return;
         this._saveSystem.PersistSavedData();
     }
 
     private void OnApplicationQuit()
     {
+        // TODO: mover pra botao de sabve
         if (this._saveSystem == null) return;
         this._saveSystem.PersistSavedData();
     }

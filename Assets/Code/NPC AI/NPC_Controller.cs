@@ -13,6 +13,12 @@ public class NPC_Controller : Interactable
     [Header("GameObject Config")]
     [SerializeField] private SpriteRenderer _npcGraphics;
 
+    protected override void Start()
+    {
+        base.Start();
+        this._charStateMachine.InitStateMachine(this._characterData);
+    }
+
     public override bool Interact()
     {
         bool flag = this._charStateMachine.Interact(out DialogBlock interactionDialog);

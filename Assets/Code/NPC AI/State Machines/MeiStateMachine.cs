@@ -45,7 +45,7 @@ public class MeiStateMachine : StateMachine
     [SerializeField] private Transform _secretRoomLocation;
     [SerializeField] private DialogBlock _secretRoomDialog;
 
-    protected override void Start()
+    public override void InitStateMachine(CharacterData characterData)
     {
         this._states = new IState[]
         {
@@ -57,7 +57,7 @@ public class MeiStateMachine : StateMachine
             new SecretRoom(this.transform, this._secretRoomLocation, this._secretRoomDialog),
         };
 
-        base.Start();
+        base.InitStateMachine(characterData);
     }
 
     public override bool Interact(out DialogBlock dialogBlock)
