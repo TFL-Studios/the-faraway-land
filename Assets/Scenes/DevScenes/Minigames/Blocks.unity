@@ -1671,6 +1671,10 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 134914210899366523, guid: 268ea04e97c9d0348860287a18605bb5, type: 3}
+      propertyPath: playerHand
+      value: 
+      objectReference: {fileID: 2077959395}
     - target: {fileID: 3889245296273967937, guid: 268ea04e97c9d0348860287a18605bb5, type: 3}
       propertyPath: m_Name
       value: GameManager

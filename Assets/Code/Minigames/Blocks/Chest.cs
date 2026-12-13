@@ -14,12 +14,13 @@ public class Chest : Interactable
       
             if (GameManager.Instance.handFull)
             {
-                Destroy(block.rb.gameObject);
+            GameManager.Instance.blockHolding.transform.SetParent(this.gameObject.transform);
                 for (int i = 0; i < chestKey.Length; i++)
                 {
                 if(chestKey[i] == 0)
                     {
                     chestKey[i] = GameManager.Instance.lastBlock;
+                    Debug.Log("algo falta");
 
                     return true;
                     }

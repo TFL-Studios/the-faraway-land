@@ -25,6 +25,7 @@ public class Block : Interactable
             gameObject.transform.SetParent(GameManager.Instance.playerHand.transform);
             gameObject.transform.localPosition = Vector3.zero;
             GameManager.Instance.lastBlock = letters;
+            GameManager.Instance.blockHolding = this.gameObject;
             return true;
         }
             return false;

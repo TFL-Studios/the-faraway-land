@@ -8,6 +8,7 @@ public class GameManager : PersistentSingleton<GameManager>
     [SerializeField] private Canvas _blackoutCanvasPrefab;
     public int lastBlock;
     public GameObject playerHand;
+    public GameObject blockHolding;
     public bool handFull = false;
 
     protected override void Awake()
