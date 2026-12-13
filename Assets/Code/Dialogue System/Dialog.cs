@@ -9,6 +9,8 @@ public struct Dialog
     public bool haveAnswer;
     public bool right;
     public int talking;
+    public bool dialogEnd;
+    public int dialogValor;
 
 
 

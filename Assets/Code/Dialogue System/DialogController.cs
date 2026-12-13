@@ -108,13 +108,16 @@ public class DialogController : InterfaceNode
         }
         if (_dialogBlock.dialog[this._index].haveAnswer)
         {
+
             this.AnswerBox();
 
             return true;
         }
         this._index++;
-        if (this._index >= _dialogBlock.dialog.Length)
+        if (currentDialog.dialogEnd || currentDialog.answers[_index].answersEnd)
         {
+            int tempDialogValor = currentDialog.dialogValor;
+            int tempAnswerValor = currentDialog.answers[_index].answersValor;
             OnEndDialog.Invoke(this._dialogBlock, 0); // TODO: mudar dialogOutcome
             return false;
         }
