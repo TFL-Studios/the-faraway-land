@@ -108,9 +108,14 @@ public class SaveSystem
         return true;
     }
 
-    public LevelSaveData FetchLevel(int levelID)
+    public LevelSaveData FetchLevel(int levelID = -1)
     {
         LevelSaveData result = null;
+
+        if (levelID == -1)
+        {
+            levelID = this._saveData.currentLevelID;
+        }
 
         for (int index = 0; index < this._saveData.levelSaveDataList.Count; index++)
         {

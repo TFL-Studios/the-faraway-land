@@ -18,6 +18,11 @@ public abstract class Interactable : MonoBehaviour
         }
     }
 
+    public virtual bool CheckInteractable()
+    {
+        return interactionStage >= 0;
+    }
+
     public virtual bool Interact()
     {
         return false;

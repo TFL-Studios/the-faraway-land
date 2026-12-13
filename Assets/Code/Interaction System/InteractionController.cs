@@ -43,7 +43,24 @@ public class InteractionController : MonoBehaviour
 
     private bool TryInteraction()
     {
-        return this._targetInteractable && this._targetInteractable.GetComponent<Interactable>().Interact();
+        bool result = false;
+
+        if (!this._targetInteractable)
+        {
+            return result;
+        }
+
+        result = this._targetInteractable.Interact();
+
+        if (!this._targetInteractable.CheckInteractable())
+        {
+            this._interactables.Remove(this._targetInteractable);
+            this._interactionPopupController.UnregisterFromRange(this._targetInteractable.InteractionPopupAnchor);
+            this._interactionPopupController.SetTarget(null);
+            this._targetInteractable = null;
+        }
+
+        return result;
     }
 
     private Interactable FindNearestInteractable()
@@ -69,6 +86,7 @@ public class InteractionController : MonoBehaviour
     private bool UpdateTargetInteractable()
     {
         Interactable nearest = this.FindNearestInteractable();
+
         bool hasChanged = this._targetInteractable != nearest;
         bool isInRange = nearest && (nearest.transform.position - (this.transform.position + this.transform.forward)).magnitude <= this._interactionDistance;
         this._targetInteractable = isInRange ? nearest : null;
@@ -77,8 +95,9 @@ public class InteractionController : MonoBehaviour
 
     private void OnTriggerEnter(Collider other)
     {
+        if (!other.CompareTag("Interactable")) { return; }
         Interactable interactable = other.GetComponent<Interactable>();
-        if (interactable)
+        if (interactable && interactable.CheckInteractable())
         {
             this._interactables.Add(interactable);
             this._interactionPopupController.RegisterInRange(interactable.InteractionPopupAnchor);
@@ -87,8 +106,9 @@ public class InteractionController : MonoBehaviour
 
     private void OnTriggerExit(Collider other)
     {
+        if (!other.CompareTag("Interactable")) { return; }
         Interactable interactable = other.GetComponent<Interactable>();
-        if (interactable)
+        if (interactable && this._interactables.Contains(interactable))
         {
             this._interactables.Remove(interactable);
             this._interactionPopupController.UnregisterFromRange(interactable.InteractionPopupAnchor);

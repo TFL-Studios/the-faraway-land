@@ -15,6 +15,8 @@ public class NPC_Controller : Interactable
 
     protected override void Start()
     {
+        this.interactionStage = 0;
+
         base.Start();
         this._charStateMachine.InitStateMachine(this._characterData);
     }

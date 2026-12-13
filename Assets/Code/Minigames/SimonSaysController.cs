@@ -33,11 +33,12 @@ public class SimonSaysController : MonoBehaviour
 
     private List<SimonSaysColors> _currentSequence = new List<SimonSaysColors>();
 
-    private int _sequenceLength = 10; // full sequence length
+    private int _sequenceLength = 4; // full sequence length
     private int _sequenceStep = 1; // section length
     private int _sequenceInput = 0; // index
 
     private SimonSaysStage _currentStage = SimonSaysStage.Off;
+    public SimonSaysStage SimonSaysStage { get { return this._currentStage; } }
 
     public void InitSequence()
     {

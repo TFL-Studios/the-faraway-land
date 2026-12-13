@@ -56,6 +56,7 @@ public class InterationPopupController : MonoBehaviour
 
     public void SetTarget(Transform interactableAnchor)
     {
+        Debug.Log("ENTRO NO SET");
         this._targetAnchor = interactableAnchor;
     }
 
