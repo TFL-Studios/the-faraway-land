@@ -21,18 +21,21 @@ public class Chest : Interactable
                     {
                     chestKey[i] = GameManager.Instance.lastBlock;
                     Debug.Log("algo falta");
+                    break;
 
-                    return true;
+                    
                     }
-                return false;
+                
 
                 }
+            if (chestKey[0] == 13 && chestKey[1] == 5 && chestKey[2] == 9)
+            {
+                Debug.Log("algo aconteceu");
             }
-
-        if (chestKey[0] == 13 &&  chestKey[1] == 5 && chestKey[2] == 9)
-        {
-            Debug.Log("algo aconteceu");
+            return true;
         }
+
+        
             
 
        return false;

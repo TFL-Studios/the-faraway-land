@@ -26,6 +26,7 @@ public class Block : Interactable
             gameObject.transform.localPosition = Vector3.zero;
             GameManager.Instance.lastBlock = letters;
             GameManager.Instance.blockHolding = this.gameObject;
+            rb.isKinematic = true;
             return true;
         }
             return false;
