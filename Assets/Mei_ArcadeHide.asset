@@ -13,10 +13,22 @@ MonoBehaviour:
   m_Name: Mei_ArcadeHide
   m_EditorClassIdentifier: Assembly-CSharp::DialogBlock
   characters:
+  - {fileID: 11400000, guid: 72bc5b8922e4b6e42aa5b1ea9ecae28d, type: 2}
   - {fileID: 11400000, guid: 51734d7ab0b2dc04b9af46e19f09d606, type: 2}
   dialog:
-  - speechs: Arcade
+  - speechs: AH! Voce me achou!
     answers: []
     haveAnswer: 0
-    right: 0
-    talking: 0
+    right: 1
+    talking: 1
+  - speechs: Tinha esquecido o que estava fazendo no meio do caminho e fiquei por
+      aqui
+    answers: []
+    haveAnswer: 0
+    right: 1
+    talking: 1
+  - speechs: Esse canto do fliperama cheira a refri de framboesa...
+    answers: []
+    haveAnswer: 0
+    right: 1
+    talking: 1

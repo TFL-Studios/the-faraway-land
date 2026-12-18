@@ -13,11 +13,16 @@ MonoBehaviour:
   m_Name: Mei_SecondChance
   m_EditorClassIdentifier: Assembly-CSharp::DialogBlock
   characters:
+  - {fileID: 11400000, guid: 72bc5b8922e4b6e42aa5b1ea9ecae28d, type: 2}
   - {fileID: 11400000, guid: 51734d7ab0b2dc04b9af46e19f09d606, type: 2}
-  - {fileID: 11400000, guid: bd7592ab58d2fb84081a016e106b7749, type: 2}
   dialog:
-  - speechs: Segunda CHance?
-    answers: []
-    haveAnswer: 0
-    right: 0
-    talking: 0
+  - speechs: ...
+    answers:
+    - options: "Desculpa, eu jogo com voc\xEA sim"
+      answerOptions: "HA! Okey, ent\xE3o voc\xEA vai ter que me procurar!"
+    - options: "Se voc\xEA \xE9 uma alucina\xE7\xE3o da minha cabe\xE7a, voc\xEA
+        bem que poderia ser mais \xFAtil"
+      answerOptions: "Eu N\xC3O sou alucina\xE7\xE3o!"
+    haveAnswer: 1
+    right: 1
+    talking: 1

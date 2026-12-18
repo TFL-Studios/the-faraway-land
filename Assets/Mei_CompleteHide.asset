@@ -13,10 +13,56 @@ MonoBehaviour:
   m_Name: Mei_CompleteHide
   m_EditorClassIdentifier: Assembly-CSharp::DialogBlock
   characters:
+  - {fileID: 11400000, guid: 72bc5b8922e4b6e42aa5b1ea9ecae28d, type: 2}
   - {fileID: 11400000, guid: 51734d7ab0b2dc04b9af46e19f09d606, type: 2}
   dialog:
-  - speechs: Tumiacho, voze emeu amigu
+  - speechs: Voce conseguiu! EBAAAA!!!
+    answers: []
+    haveAnswer: 0
+    right: 1
+    talking: 1
+  - speechs: Agora voce nao eh um estranho, voce eh meu amigo!
+    answers: []
+    haveAnswer: 0
+    right: 1
+    talking: 1
+  - speechs: Entao agora a gente pode conversar?
     answers: []
     haveAnswer: 0
     right: 0
     talking: 0
+  - speechs: Pode! O que voce quer saber?
+    answers: []
+    haveAnswer: 0
+    right: 1
+    talking: 1
+  - speechs: Voce saberia me dizer por qual motivo eu to aqui?
+    answers: []
+    haveAnswer: 0
+    right: 0
+    talking: 0
+  - speechs: Ah...
+    answers: []
+    haveAnswer: 0
+    right: 1
+    talking: 1
+  - speechs: Eh que, sabe...
+    answers: []
+    haveAnswer: 0
+    right: 1
+    talking: 1
+  - speechs: Ele tava bem bravo...
+    answers: []
+    haveAnswer: 0
+    right: 1
+    talking: 1
+  - speechs: Como assim?
+    answers: []
+    haveAnswer: 0
+    right: 0
+    talking: 0
+  - speechs: "Eh... Eh s\xF3 isso que eu sei..."
+    answers: []
+    haveAnswer: 0
+    right: 1
+    talking: 1

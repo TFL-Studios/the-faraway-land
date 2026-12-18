@@ -13,11 +13,15 @@ MonoBehaviour:
   m_Name: Mei_LastChance
   m_EditorClassIdentifier: Assembly-CSharp::DialogBlock
   characters:
+  - {fileID: 11400000, guid: 72bc5b8922e4b6e42aa5b1ea9ecae28d, type: 2}
   - {fileID: 11400000, guid: 51734d7ab0b2dc04b9af46e19f09d606, type: 2}
-  - {fileID: 11400000, guid: bd7592ab58d2fb84081a016e106b7749, type: 2}
   dialog:
-  - speechs: Ultima chance!
-    answers: []
-    haveAnswer: 0
-    right: 0
-    talking: 0
+  - speechs: .........
+    answers:
+    - options: Ei, eu fui meio babaca mesmo. Me desculpa.
+      answerOptions: "HA! Okey, ent\xE3o voc\xEA vai ter que me procurar!"
+    - options: "Aff, para de ser dram\xE1tica. Eu n\xE3o te fiz nada!"
+      answerOptions: .  .  .
+    haveAnswer: 1
+    right: 1
+    talking: 1
