@@ -19,6 +19,11 @@ public class InterationPopupController : MonoBehaviour
         this._cameraController = GameObject.FindAnyObjectByType<CameraController>();
     }
 
+    private void Start()
+    {
+        this.transform.SetSiblingIndex(0);
+    }
+
     private void Update()
     {
         for (int i = 0; i < Mathf.Max(this._anchorsInRange.Count, this._closedPopups.Count); i++)
