@@ -15,7 +15,7 @@ MonoBehaviour:
   characters:
   - {fileID: 11400000, guid: 72bc5b8922e4b6e42aa5b1ea9ecae28d, type: 2}
   dialog:
-  - speechs: Ok, agora preciso achar uma janela pra fugir, tem uma perto desse brinquedao
+  - speechs: Legal, agora eu posso passar
     answers: []
     haveAnswer: 0
     right: 0

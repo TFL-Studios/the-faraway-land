@@ -15,7 +15,12 @@ MonoBehaviour:
   characters:
   - {fileID: 11400000, guid: 72bc5b8922e4b6e42aa5b1ea9ecae28d, type: 2}
   dialog:
-  - speechs: Preciso descobrir como abrir esse portao
+  - speechs: "Hmm, parece que tem uma janela pra depois desse port\xE3o..."
+    answers: []
+    haveAnswer: 0
+    right: 0
+    talking: 0
+  - speechs: Mas preciso primeiro consegur cortar essa FITA HELLERMAN!!!
     answers: []
     haveAnswer: 0
     right: 0

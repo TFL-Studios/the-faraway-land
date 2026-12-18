@@ -15,7 +15,17 @@ MonoBehaviour:
   characters:
   - {fileID: 11400000, guid: 72bc5b8922e4b6e42aa5b1ea9ecae28d, type: 2}
   dialog:
-  - speechs: "Tenho que achar uma sa\xEDda"
+  - speechs: "U\xE9???"
+    answers: []
+    haveAnswer: 0
+    right: 0
+    talking: 0
+  - speechs: "Onde \xE9 que eu to?"
+    answers: []
+    haveAnswer: 0
+    right: 0
+    talking: 0
+  - speechs: "Tenho que achar uma sa\xEDda desse lugar bizarro"
     answers: []
     haveAnswer: 0
     right: 0

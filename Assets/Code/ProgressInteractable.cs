@@ -5,6 +5,7 @@ public class ProgressInteractable : Interactable
     [SerializeField] private ProgressionTier _targetQuest;
     [SerializeField] private int _minQuestStage;
     [SerializeField] private int _targetQuestStage;
+    [SerializeField] private DialogBlock _beforeDialog;
     [SerializeField] private DialogBlock _dialog;
     [SerializeField] private GameObject _sla;
 
@@ -30,7 +31,7 @@ public class ProgressInteractable : Interactable
                 break;
         }
 
-        this.interactionStage = (stage >= this._minQuestStage && stage < this._targetQuestStage) ? 0 : -1;
+        this.interactionStage = (stage >= this._minQuestStage && stage < this._targetQuestStage) || this._beforeDialog != null ? 0 : -1;
 
         return base.CheckInteractable();
     }
@@ -65,6 +66,10 @@ public class ProgressInteractable : Interactable
                 }
                 GameManager.Instance.StartDialog(this._dialog);
             }
+        }
+        else
+        {
+            GameManager.Instance.StartDialog(this._beforeDialog);
         }
 
         return flag;
